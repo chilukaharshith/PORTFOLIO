@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f6f9;
+    color:#333;
+}
+
+nav{
+    background:#222;
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+nav a:hover{
+    color:#00bcd4;
+}
+
+header{
+    background:linear-gradient(to right,#00bcd4,#0072ff);
+    color:white;
+    padding:60px 20px;
+    text-align:center;
+}
+
+section{
+    padding:40px;
+}
+
+/* .about{
+    text-align:center;
+} */
+img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    border:5px solid #00bcd4;
+}
+.education{
+    background:#ffffff;
+    border-radius:10px;
+    padding:20px;
+    width:60%;
+    margin:auto;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+.education h3{
+    color:#00ccff;
+}
+.skills{
+ background:#ffffff;
+    border-radius:10px;
+    padding:20px;
+    width:50%;
+    margin:auto;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+.skill-box{
+    background:white;
+    margin:10px;
+    padding:20px;
+    border-radius:10px;
+    width:150px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.projects{
+    background:#ffffff;
+    border-radius:10px;
+    padding:20px;
+    width:50%;
+    margin:auto;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+.personalinfo{
+   background:#ffffff;
+    border-radius:10px;
+    padding:20px;
+    width:60%;
+    margin:auto;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+.contact{
+    text-align:center;
+    background:#e8f7fa;
+    border-radius:10px;
+    background:white;
+    margin:10px;
+    padding:20px;
+    border-radius:10px;
+    width:150px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+     background:#ffffff;
+    border-radius:10px;
+    padding:20px;
+    width:60%;
+    margin:auto;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+
+input, textarea{
+    width:60%;
+    padding:10px;
+    margin:10px;
+    border-radius:5px;
+    border:1px solid gray;
+}
+
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;    padding:15px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header>
+    <img src="IMG_20260314_120857.jpg" alt="profile">
+    <h1>Chiluka Harshith Reddy</h1>
+    <p>Web Developer | Student</p>
+</header>
+
+<section id="about" class="about">
+    <div class="education">
+    <h2>Career Objective</h2>    
+    <p style="text-align: justify;">Seeking a challenging position as a Front-End / Software Developer where I can apply my knowledge of Data Structures and Algorithms (DSA), HTML, CSS, and JavaScript to build efficient, scalable, and user-friendly applications. Passionate about problem-solving and writing clean, optimized code while continuously learning new technologies to enhance my development skills.</p>
+    </div>
+</section>
+
+
+<section id="education">
+    <div class="education">
+         <h2> Education Details</h2>
+        <h3>Bachelor Degree</h3>
+        <p>B.Tech in Computer Science:9.5CGPA</p>
+        <p>KL University Aziz Nagar</p>
+        <p>2022 - 2026</p>
+
+        <h3>Intermediate</h3>
+        <p>MPC</p>
+        <p>pragathi Junior College::97%
+             Ayappa Scoitey Madhapur</p>
+        <p>2023 - 2025</p>
+
+        <h3>School</h3>
+        <p>SSC:9.7</p>
+        <p>Montessori E/M High School Shad Nagar</p>
+        <p>2022-2023</p>
+    </div>
+</section>
+<section id="skills">
+    <div class="skills">
+        <h2>My Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>JAVA</li>
+                <li>JAVA SCRIPT</li>
+                <li>PYTHON</li>
+                <li>C++</li>
+
+            </ul>
+        </h2>
+     </div>
+</section>
+
+<section id="projects">
+    
+    <div class="projects">
+            <h2>Projects</h2>
+            <h3>Hospital Website</h3>
+            <p>Created using HTML & CSS.</p>
+
+        <div class="project-card">
+            <h3>Spotify Clone</h3>
+            <p>Music website project.</p>
+        </div>
+    </div>
+</section>
+<section id="personalinfo">
+
+        <div class="personalinfo">
+            <h2>Personal info</h2>
+            <p>
+            Name:Chiluka Harshith Reddy
+                <br>
+                Location:Hyderabad ,LB Nagar
+                <br>
+
+                Hobbies:playing cricket,web design,Horse Riding.
+
+                <br>
+                Languages Known:English,Telugu,Hindi.
+                
+
+            
+            </p>
+
+        </div>
+
+</section>
+
+
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+
+    <div class="contact-info">
+         Address: H.No 2-45, Main Street <br>
+        City: Hyderabad <br>
+         Phone: 9848294472 <br>
+        Email: chilukaharshithreddy@gmail.com
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 My Portfolio | Designed by Harshith reddy</p>
+</footer>
+
+</body>
+</html>
